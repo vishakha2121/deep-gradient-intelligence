@@ -48123,15 +48123,3 @@ dist-ssr/
 *.h5
 *.onnx
 checkpoints/
-logs/
-# ================================
-# Python / Backend (FastAPI/Flask)
-# ================================
-__pycache__/
-*.py[cod]
-*$py.class
-venv/
-env/
-.venv/
-ENV/
-env.bak/
